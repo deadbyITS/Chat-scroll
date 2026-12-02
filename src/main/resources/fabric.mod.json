@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "chatscroller",
+  "version": "${version}",
+  "name": "ChatScroller",
+  "description": "A draggable scrollbar for the Minecraft chat history.",
+  "authors": ["ChatScroller"],
+  "environment": "client",
+  "entrypoints": {
+    "client": []
+  },
+  "mixins": [
+    "chatscroller.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
